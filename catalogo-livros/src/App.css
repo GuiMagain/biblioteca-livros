@@ -1,0 +1,63 @@
+.app {
+  max-width: 600px;
+  margin: 40px auto;
+  font-family: Arial, sans-serif;
+  padding: 0 16px;
+}
+
+.book-form {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.book-form input,
+.book-form select {
+  flex: 1;
+  padding: 8px;
+}
+
+.book-form button {
+  padding: 8px 12px;
+}
+
+.book-list {
+  list-style: none;
+  padding: 0;
+}
+
+.book-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 10px;
+  margin-bottom: 8px;
+}
+
+.status {
+  margin-left: 8px;
+  font-size: 0.85em;
+  padding: 2px 8px;
+  border-radius: 10px;
+}
+
+.status.lido {
+  background: #d4f7d4;
+  color: #1a7a1a;
+}
+
+.status.nao-lido {
+  background: #fde0d0;
+  color: #a34a00;
+}
+
+.book-actions button {
+  margin-left: 6px;
+}
+
+.error {
+  color: red;
+}
